@@ -70,6 +70,6 @@ dotnet build -c Release
 
 ## Вопросы и идеи
 
-Напишите в [Issues](https://github.com/Ridikxs/hubby/issues). Особенно пригодятся поправки к переводам.
+Напишите в [Issues](https://github.com/hubby-app/hubby/issues). Особенно пригодятся поправки к переводам.
 
 Авторы: [Ridikxs](https://github.com/Ridikxs) и [RoNi](https://github.com/justtroni).
