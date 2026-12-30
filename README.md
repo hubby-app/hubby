@@ -7,7 +7,7 @@
 <a href="https://t.me/HubbyRemindBot"><img src="https://img.shields.io/badge/Telegram-2aabee?style=for-the-badge" alt="Telegram"></a>
 </p>
 
-<p align="center">[Русский](README.ru.md)</p>
+<p align="center"><a href="README.ru.md">Русский</a></p>
 
 Hubby reminds you about the anniversary, the milk and the school run, and can ask again until it is done. It is free and speaks English, Русский, Українська, Türkçe, Azərbaycanca and ქართული.
 
@@ -32,7 +32,7 @@ Hubby reminds you about the anniversary, the milk and the school run, and can as
 
 ## Install
 
-| | |
+| Where | How |
 |---|---|
 | **Browser** | Open [hubby.rovex.cc](https://hubby.rovex.cc/?from=github) |
 | **Windows 10 and 11** | [Hubby.exe](https://hubby.rovex.cc/Hubby.exe), one file, no installer |

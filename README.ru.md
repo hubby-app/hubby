@@ -7,7 +7,7 @@
 <a href="https://t.me/HubbyRemindBot"><img src="https://img.shields.io/badge/Telegram-2aabee?style=for-the-badge" alt="Telegram"></a>
 </p>
 
-<p align="center">[English](README.md)</p>
+<p align="center"><a href="README.md">English</a></p>
 
 Hubby напомнит о годовщине, молоке и детях из школы, а если нужно, будет напоминать снова, пока дело не сделано. Бесплатно, на шести языках: русский, English, Українська, Türkçe, Azərbaycanca, ქართული.
 
@@ -32,7 +32,7 @@ Hubby напомнит о годовщине, молоке и детях из ш
 
 ## Установка
 
-| | |
+| Где | Как |
 |---|---|
 | **Браузер** | Откройте [hubby.rovex.cc](https://hubby.rovex.cc/?from=github) |
 | **Windows 10 и 11** | [Hubby.exe](https://hubby.rovex.cc/Hubby.exe), один файл, без установки |
