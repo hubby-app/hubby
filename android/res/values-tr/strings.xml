@@ -1,0 +1,13 @@
+<resources>
+  <string name="channel">Hatırlatmalar</string>
+  <string name="channel_silent">Sessiz hatırlatmalar</string>
+  <string name="offline">Hubby ile bağlantı yok. İlk açılış için internet gerekir, sonra uygulama internetsiz de açılır.</string>
+  <string name="again">Tekrar dene</string>
+  <string name="add">Yeni hatırlatma</string>
+  <string name="dictate">Dikte et</string>
+  <string name="old_browser">Bu telefonun yerleşik tarayıcısı Hubby için çok eski. Uygulama mağazasından “Android System WebView” veya Chrome’u güncelleyip Hubby’yi yeniden açın.</string>
+  <string name="update">Güncelle</string>
+  <string name="channel_updates">Güncellemeler</string>
+  <string name="update_ready">Hubby’nin yeni sürümü hazır. Yüklemek için dokunun</string>
+  <string name="updated">Hubby güncellendi. Açmak için dokunun</string>
+</resources>

@@ -1,0 +1,13 @@
+<resources>
+  <string name="channel">Напоминания</string>
+  <string name="channel_silent">Напоминания без звука</string>
+  <string name="offline">Нет связи с Hubby. Для первого запуска нужен интернет, потом приложение откроется и без него.</string>
+  <string name="again">Повторить</string>
+  <string name="add">Новое напоминание</string>
+  <string name="dictate">Надиктовать</string>
+  <string name="old_browser">Встроенный браузер этого телефона слишком старый для Hubby. Обновите «Android System WebView» или Chrome в магазине приложений и откройте Hubby снова.</string>
+  <string name="update">Обновить</string>
+  <string name="channel_updates">Обновления</string>
+  <string name="update_ready">Новая версия Hubby готова. Нажмите, чтобы установить</string>
+  <string name="updated">Hubby обновлён. Нажмите, чтобы открыть</string>
+</resources>

@@ -1,0 +1,13 @@
+bin/
+obj/
+build/
+*.apk
+*.exe
+
+# keys never belong here
+*.p12
+*.pem.key
+*password*
+*update-key*
+*backup-key*
+.env

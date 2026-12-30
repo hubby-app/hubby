@@ -1,0 +1,8 @@
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+  <shortcut android:shortcutId="voice" android:icon="@drawable/mic" android:shortcutShortLabel="@string/dictate">
+    <intent android:action="android.intent.action.VIEW" android:targetPackage="cc.rovex.hubby" android:targetClass="cc.rovex.hubby.MainActivity"><extra android:name="act" android:value="voice"/></intent>
+  </shortcut>
+  <shortcut android:shortcutId="new" android:icon="@drawable/plus" android:shortcutShortLabel="@string/add">
+    <intent android:action="android.intent.action.VIEW" android:targetPackage="cc.rovex.hubby" android:targetClass="cc.rovex.hubby.MainActivity"><extra android:name="act" android:value="new"/></intent>
+  </shortcut>
+</shortcuts>

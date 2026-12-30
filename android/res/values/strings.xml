@@ -1,0 +1,13 @@
+<resources>
+  <string name="channel">Reminders</string>
+  <string name="channel_silent">Reminders without sound</string>
+  <string name="offline">No connection to Hubby. The first start needs the internet; after that the app opens without it too.</string>
+  <string name="again">Try again</string>
+  <string name="add">New reminder</string>
+  <string name="dictate">Dictate</string>
+  <string name="old_browser">The built-in browser of this phone is too old for Hubby. Update “Android System WebView” or Chrome in the app store, then open Hubby again.</string>
+  <string name="update">Update</string>
+  <string name="channel_updates">Updates</string>
+  <string name="update_ready">A new version of Hubby is ready. Tap to install</string>
+  <string name="updated">Hubby has been updated. Tap to open</string>
+</resources>

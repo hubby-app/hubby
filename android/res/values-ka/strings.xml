@@ -1,0 +1,13 @@
+<resources>
+  <string name="channel">შეხსენებები</string>
+  <string name="channel_silent">შეხსენებები ხმის გარეშე</string>
+  <string name="offline">Hubby-სთან კავშირი არ არის. პირველი გაშვებისთვის საჭიროა ინტერნეტი, შემდეგ აპი მის გარეშეც გაიხსნება.</string>
+  <string name="again">ხელახლა ცდა</string>
+  <string name="add">ახალი შეხსენება</string>
+  <string name="dictate">კარნახი</string>
+  <string name="old_browser">ამ ტელეფონის ჩაშენებული ბრაუზერი Hubby-სთვის ძალიან ძველია. განაახლეთ „Android System WebView“ ან Chrome აპების მაღაზიაში და ხელახლა გახსენით Hubby.</string>
+  <string name="update">განახლება</string>
+  <string name="channel_updates">განახლებები</string>
+  <string name="update_ready">Hubby-ს ახალი ვერსია მზადაა. დასაყენებლად შეეხეთ</string>
+  <string name="updated">Hubby განახლდა. გასახსნელად შეეხეთ</string>
+</resources>

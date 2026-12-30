@@ -1,0 +1,13 @@
+<resources>
+  <string name="channel">Xatırlatmalar</string>
+  <string name="channel_silent">Səssiz xatırlatmalar</string>
+  <string name="offline">Hubby ilə əlaqə yoxdur. İlk açılış üçün internet lazımdır, sonra tətbiq internetsiz də açılır.</string>
+  <string name="again">Yenidən cəhd et</string>
+  <string name="add">Yeni xatırlatma</string>
+  <string name="dictate">Diktə et</string>
+  <string name="old_browser">Bu telefonun daxili brauzeri Hubby üçün çox köhnədir. Tətbiq mağazasında «Android System WebView» və ya Chrome-u yeniləyin və Hubby-ni yenidən açın.</string>
+  <string name="update">Yenilə</string>
+  <string name="channel_updates">Yeniləmələr</string>
+  <string name="update_ready">Hubby-nin yeni versiyası hazırdır. Quraşdırmaq üçün toxunun</string>
+  <string name="updated">Hubby yeniləndi. Açmaq üçün toxunun</string>
+</resources>

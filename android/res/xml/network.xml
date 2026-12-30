@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- https only; the roots of Let's Encrypt are included, because Android 7.0 and some old firmwares lack them -->
+<network-security-config>
+  <base-config cleartextTrafficPermitted="false">
+    <trust-anchors>
+      <certificates src="system"/>
+      <certificates src="@raw/isrg_root_x1"/>
+      <certificates src="@raw/isrg_root_x2"/>
+    </trust-anchors>
+  </base-config>
+</network-security-config>
