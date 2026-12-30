@@ -70,6 +70,6 @@ No ads and no advertising trackers. Speech is recognised by Cloudflare, with Dee
 
 ## Questions and ideas
 
-Open an [issue](https://github.com/hubby-app/hubby/issues). Corrections to the translations are especially welcome.
+Open an [issue](https://github.com/roridix/hubby/issues). Corrections to the translations are especially welcome.
 
 Made by [Ridikxs](https://github.com/Ridikxs) and [RoNi](https://github.com/justtroni).
